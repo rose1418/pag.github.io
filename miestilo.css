@@ -1,0 +1,219 @@
+/* Estilos generales */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Estilo de la cabecera */
+header {
+    background-color: #f7f7f7;
+    padding: 2%;
+    text-align: center;
+    border-top: 10px solid #ffb3b3;
+    border-bottom: 10px solid #ffcc99;
+    color: #666666;
+}
+
+h1 {
+  font-size: 60px;  /* elige el tamaño que quieras */
+  font-weight: bold; /* si quieres que siga en negritas */
+}
+
+
+/* Estilo para la imagen del logo en la cabecera */
+.imagen-intine {
+    width: 50px;
+    height: auto;
+    vertical-align: middle;
+    margin-left: 10px;
+}
+
+.imagen-postres {
+    width: 300px;
+    height: auto;
+    vertical-align: middle;
+    margin-left: 10px;
+}
+
+/* Estilo para los enlaces de navegación */
+.navbar ul {
+    background-color: #f3e6ff;
+    list-style: none;
+    display: flex;
+    justify-content: flex-start;
+    padding: 0;
+    margin: 0;
+}
+
+/* Estilo para los botones de navegación */
+.btn-nav {
+    background-color: #ffebcc;
+    color: #4d4d4d;
+    border: 1px solid #f2c1a3;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+/* Estilo cuando se pasa el cursor sobre los botones */
+.btn-nav:hover {
+    background-color: #e3d9ff;
+}
+
+/* Estilo para los artículos */
+.articulo {
+    background-color: #f9f9f9;
+    flex: 3;
+    padding: 20px;
+    font-size: 15px;
+}
+
+.articulo {
+    background-color: #f9f9f9;
+    flex: 3;
+    padding: 10px;
+    font-size: 15px;
+}
+
+.articulo2 {
+  font-size: 15px; /* Puedes cambiarlo a 13px o 12px si lo quieres más chico */
+  line-height: 1.5;
+  font-family: Arial, sans-serif;
+}
+
+.articulo3 {
+  font-size: 15px; /* Puedes cambiarlo a 13px o 12px si lo quieres más chico */
+  line-height: 1.5;
+  font-family: Arial, sans-serif;
+}
+
+.articulo4 {
+  font-size: 15px; /* Puedes cambiarlo a 13px o 12px si lo quieres más chico */
+  line-height: 1.5;
+  font-family: Arial, sans-serif;
+}
+
+
+/* Estilo para las imágenes debajo del artículo */
+.imagen-pastel {
+    width: 185px;
+    height: right;
+    display: block;
+    margin: 20px auto;
+}
+.imagen-pastel {
+    margin-bottom: 20px; /* Añade espacio debajo de la imagen del pastel */
+}
+/* Estilo para las imágenes debajo del artículo */
+.imagen-zanaoria {
+    width: 185px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+
+/* Estilo para las imágenes debajo del artículo */
+.imagen-fresa {
+    width: 185px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+
+/* Estilo para las imágenes debajo del artículo */
+.imagen-chef {
+    width: 300px;
+    height: right;
+    display: block;
+    margin: 20px auto;
+}
+
+.imagen-telefono2 {
+    width: 300px;
+    height: right;
+    display: block;
+    margin: 20px auto;
+}
+/* Estilo para el contenedor de propaganda */
+.propaganda {
+  width: 40%;         /* hace que el bloque sea más angosto */
+  margin: 0 auto;     /* centra horizontalmente */
+  padding: 20px;      /* agrega espacio interno */
+  text-align: center; /* centra el texto */
+  background: #f2c1a3;
+  font-size: 15px;
+}
+
+.propaganda img {
+  max-width: 40%;     /* reduce el tamaño de la imagen */
+  height: auto;       /* mantiene la proporción */
+  background: #f8b5e3;
+}
+
+.propaganda2 {
+  width: 80%;         /* hace que el bloque sea más angosto */
+  margin: 0 auto;     /* centra horizontalmente */
+  padding: 20px;      /* agrega espacio interno */
+  text-align: center; /* centra el texto */
+  background: #b5c0f8;
+  font-size: 25px;
+}
+
+.propaganda2 img {
+  max-width: 50%;     /* reduce el tamaño de la imagen */
+  height: auto;       /* mantiene la proporción */
+  background: #f8b5e3;
+}
+
+.propaganda3 {
+  width: 60%;         /* hace que el bloque sea más angosto */
+  margin: 0 auto;     /* centra horizontalmente */
+  padding: 20px;      /* agrega espacio interno */
+  text-align: center; /* centra el texto */
+  background: #fcfcfd;
+  font-size: 15px;
+}
+
+.propaganda3 img {
+  max-width: 60%;     /* reduce el tamaño de la imagen */
+  height: auto;       /* mantiene la proporción */
+  background: #f8b5e3;
+}
+
+.propaganda4 {
+  width: 60%;         /* hace que el bloque sea más angosto */
+  margin: 0 auto;     /* centra horizontalmente */
+  padding: 20px;      /* agrega espacio interno */
+  text-align: center; /* centra el texto */
+  background: #fcfcfd;
+  font-size: 15px;
+}
+
+.propaganda4 img {
+  max-width: 60%;     /* reduce el tamaño de la imagen */
+  height: auto;       /* mantiene la proporción */
+  background: #f8b5e3;
+}
+
+/* Estilo para el pie de página */
+.pie {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  height: 60px;
+  background: #f8b5e3;
+  color: white;
+  text-align: center;
+  line-height: 60px;
+}
+
+/* Contenedor flexible para el contenido */
+.contenedor {
+    display: flex;
+    width: 100vw;
+    padding: 20px;
+}
+
