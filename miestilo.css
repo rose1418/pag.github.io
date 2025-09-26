@@ -90,13 +90,6 @@ h1 {
   font-family: Arial, sans-serif;
 }
 
-.articulo4 {
-  font-size: 15px; /* Puedes cambiarlo a 13px o 12px si lo quieres más chico */
-  line-height: 1.5;
-  font-family: Arial, sans-serif;
-}
-
-
 /* Estilo para las imágenes debajo del artículo */
 .imagen-pastel {
     width: 185px;
@@ -125,13 +118,6 @@ h1 {
 
 /* Estilo para las imágenes debajo del artículo */
 .imagen-chef {
-    width: 300px;
-    height: right;
-    display: block;
-    margin: 20px auto;
-}
-
-.imagen-telefono2 {
     width: 300px;
     height: right;
     display: block;
@@ -178,21 +164,6 @@ h1 {
 }
 
 .propaganda3 img {
-  max-width: 60%;     /* reduce el tamaño de la imagen */
-  height: auto;       /* mantiene la proporción */
-  background: #f8b5e3;
-}
-
-.propaganda4 {
-  width: 60%;         /* hace que el bloque sea más angosto */
-  margin: 0 auto;     /* centra horizontalmente */
-  padding: 20px;      /* agrega espacio interno */
-  text-align: center; /* centra el texto */
-  background: #fcfcfd;
-  font-size: 15px;
-}
-
-.propaganda4 img {
   max-width: 60%;     /* reduce el tamaño de la imagen */
   height: auto;       /* mantiene la proporción */
   background: #f8b5e3;
